@@ -50,6 +50,7 @@ You can also view the data [in table form!](./arms.tsv)
 - [How many axes does my robot need?](http://robohub.org/how-many-axes-does-my-robot-need/)
 - [The Difference between Cartesian, Six-Axis, and SCARA Robots](http://www.machinedesign.com/motion-control/difference-between-cartesian-six-axis-and-scara-robots)
 - [List of arms supported by ROS (Robot Operating System)](http://robots.ros.org/tags/#arm)
+- [BotsTest](https://botstest.com/) - [Robot database](https://botstest.com/robots/) for comparing published robot-arm specifications and finding the source material.
 
 ### Youtube channels and playlists
 
